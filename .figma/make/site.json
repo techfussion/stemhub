@@ -1,0 +1,10 @@
+{
+  "description": "Showcases Oakmont Solutions’ web, mobile, AI, and cloud services, case studies, and team to help founders find a trusted technical partner and start a project.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

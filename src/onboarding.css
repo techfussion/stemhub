@@ -1,0 +1,70 @@
+/* Onboarding only. Uses the existing design tokens (--ink, --paper, --green, --purple, --line, --display)
+   and existing classes (.logo, .eyebrow, .primary-button, .secondary-button, .test-art, .book-shape, .pencil, .spark). */
+.ob-shell { min-height: 100vh; background: var(--paper); }
+.ob-top { height: 86px; padding: 0 clamp(22px, 5vw, 76px); display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+.ob-link { border: 0; background: none; padding: 0; min-height: 44px; font-size: 12px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; color: var(--ink); }
+.ob-inline { min-height: 0; margin-top: 4px; }
+
+.ob-register { max-width: 1180px; margin: 0 auto; padding: 48px clamp(22px, 5vw, 68px) 90px; display: grid; grid-template-columns: 1fr 1.05fr; gap: 24px; align-items: start; }
+.ob-hero { position: sticky; top: 24px; min-height: 560px; display: flex; flex-direction: column; background: var(--green); border-radius: 26px; padding: 42px; overflow: hidden; box-shadow: 0 10px 35px rgba(65, 90, 33, 0.1); }
+.ob-hero .eyebrow { color: #556a24; }
+.ob-hero h1 { margin: 0 0 14px; font: 800 clamp(34px, 4vw, 52px)/1.04 var(--display); letter-spacing: -0.055em; max-width: 460px; }
+.ob-hero > p:not(.eyebrow) { font-size: 14px; line-height: 1.6; color: #465038; max-width: 400px; }
+.ob-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.ob-chips span { background: rgba(255, 255, 255, 0.55); border-radius: 99px; padding: 6px 12px; font-size: 10px; font-weight: 700; }
+.ob-art { position: relative; flex: 1; min-height: 210px; margin-top: 10px; }
+
+.ob-card { background: var(--white); border: 1px solid var(--line); border-radius: 24px; padding: 38px; }
+.ob-card h2 { margin: 0; font: 700 clamp(30px, 3.4vw, 42px)/1.05 var(--display); letter-spacing: -0.05em; }
+.ob-sub { margin: 10px 0 28px; color: var(--muted); font-size: 12px; line-height: 1.6; }
+.ob-field { position: relative; margin-bottom: 14px; }
+.ob-field label { display: block; margin-bottom: 7px; font-size: 11px; font-weight: 700; }
+.ob-field input, .ob-field select { width: 100%; height: 50px; padding: 0 14px; border: 1px solid var(--line); border-radius: 11px; background: var(--white); color: var(--ink); font-size: 13px; outline: 0; }
+.ob-field input:focus, .ob-field select:focus { border-color: var(--purple); box-shadow: 0 0 0 3px rgba(129, 117, 229, 0.18); }
+.ob-field [aria-invalid="true"] { border-color: var(--red); }
+.ob-error { min-height: 0; margin-top: 6px; color: var(--red); font-size: 10px; }
+.ob-error:empty { display: none; }
+.ob-password { position: relative; }
+.ob-password input { padding-right: 70px; }
+.ob-password button { position: absolute; right: 6px; top: 6px; height: 38px; padding: 0 12px; border: 0; border-radius: 8px; background: none; font-size: 11px; font-weight: 700; }
+.ob-combo { position: relative; }
+.ob-combo ul { position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% + 4px); margin: 0; padding: 6px; list-style: none; max-height: 240px; overflow: auto; background: var(--white); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 14px 34px rgba(20, 30, 25, 0.14); }
+.ob-combo li { min-height: 42px; display: flex; align-items: center; padding: 0 12px; border-radius: 8px; font-size: 12px; cursor: pointer; }
+.ob-combo li[aria-selected="true"], .ob-combo li[role="option"]:hover { background: var(--purple-soft); }
+.ob-combo .ob-help { min-height: 0; padding: 10px 12px; color: var(--muted); font-size: 10px; cursor: default; }
+.ob-actions { position: sticky; bottom: 0; padding: 14px 0 4px; background: var(--white); }
+.ob-submit { width: 100%; min-height: 52px; }
+.ob-switch { margin: 12px 0 0; text-align: center; color: var(--muted); font-size: 11px; }
+.ob-single { max-width: 520px; margin: 0 auto; padding: 56px 22px 90px; }
+
+.ob-welcome { max-width: 1180px; min-height: calc(100vh - 86px); margin: 0 auto; padding: 50px clamp(22px, 5vw, 68px); display: grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(40px, 8vw, 110px); align-items: center; }
+.ob-welcome-art { position: relative; min-height: 480px; border-radius: 28px; overflow: hidden; background: var(--purple); color: var(--white); display: grid; place-items: center; }
+.ob-ring { position: absolute; width: 400px; height: 400px; border: 1px solid rgba(255, 255, 255, 0.3); border-radius: 50%; }
+.ob-ring.two { width: 270px; height: 270px; }
+.ob-welcome-icon { position: relative; z-index: 2; width: 112px; height: 112px; display: grid; place-items: center; border-radius: 34px; background: rgba(255, 255, 255, 0.18); border: 1px solid rgba(255, 255, 255, 0.3); transform: rotate(-5deg); }
+.ob-welcome-art > i { position: absolute; right: 26px; bottom: 26px; padding: 8px 12px; border-radius: 99px; background: var(--green); color: var(--ink); font-size: 10px; font-style: normal; font-weight: 700; }
+.ob-welcome-copy h1 { margin: 0; font: 700 clamp(40px, 5vw, 64px)/1 var(--display); letter-spacing: -0.06em; }
+.ob-lead { max-width: 480px; margin: 18px 0 0; color: var(--muted); font-size: 14px; line-height: 1.7; }
+.ob-dots { display: flex; gap: 8px; margin: 34px 0; }
+.ob-dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--line); transition: width 0.2s; }
+.ob-dots i.on { width: 26px; border-radius: 8px; background: var(--purple); }
+.ob-welcome-actions { display: flex; gap: 10px; }
+.ob-welcome-actions .primary-button { min-width: 210px; }
+
+@media (max-width: 860px) {
+  .ob-register, .ob-welcome { grid-template-columns: 1fr; }
+  .ob-hero { position: static; min-height: 0; padding: 28px; }
+  .ob-art { display: none; }
+  .ob-welcome { min-height: 0; padding-top: 28px; gap: 30px; }
+  .ob-welcome-art { min-height: 260px; }
+  .ob-ring { width: 300px; height: 300px; }
+  .ob-ring.two { width: 190px; height: 190px; }
+}
+@media (max-width: 720px) {
+  .ob-top { height: 68px; padding: 0 18px; }
+  .ob-register { padding: 20px 18px 60px; }
+  .ob-card { padding: 24px 18px; border-radius: 18px; }
+  .ob-field input, .ob-field select { font-size: 16px; } /* prevents iOS zoom on focus */
+  .ob-welcome-actions { flex-direction: column-reverse; }
+  .ob-welcome-actions button { width: 100%; }
+}
