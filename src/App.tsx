@@ -1,5 +1,5 @@
 import { useState } from "react";
-import Onboarding from "./onboarding";
+import Onboarding from "./Onboarding";
 
 type IconName =
   | "home"
